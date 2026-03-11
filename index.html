@@ -2,75 +2,116 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<title>Portafolio - Problemas Económicos de México</title>
+<title>Portafolio Problemas Económicos de México</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
 <style>
 
-body{
-font-family: Arial, sans-serif;
+*{
 margin:0;
-background:#f2f2f2;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
 }
 
-header{
-background:#8b0000;
+body{
+background:#0f172a;
 color:white;
-padding:30px;
-text-align:center;
 }
 
-nav{
-background:#333;
-padding:15px;
+/* pantalla inicial */
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
 text-align:center;
+background-image:url("https://images.unsplash.com/photo-1581091012184-7c37a0d3e5ab");
+background-size:cover;
+background-position:center;
 }
 
-nav a{
+.hero h1{
+font-size:60px;
+margin-bottom:10px;
+}
+
+.hero p{
+font-size:22px;
+margin-bottom:40px;
+}
+
+/* botones */
+
+.botones{
+display:flex;
+gap:30px;
+}
+
+.btn{
+padding:18px 35px;
+font-size:18px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+background:#e11d48;
 color:white;
-margin:15px;
+transition:0.3s;
 text-decoration:none;
-font-weight:bold;
 }
 
-nav a:hover{
-color:yellow;
+.btn:hover{
+background:#be123c;
+transform:scale(1.08);
 }
+
+/* secciones */
 
 section{
+padding:80px 10%;
 background:white;
-margin:25px;
-padding:30px;
-border-radius:10px;
-box-shadow:0 0 10px rgba(0,0,0,0.1);
+color:#111;
 }
 
-h2{
-color:#8b0000;
-}
-
-img{
-width:100%;
-max-width:500px;
-border-radius:10px;
-margin-top:10px;
+section h2{
+font-size:40px;
+margin-bottom:40px;
+text-align:center;
 }
 
 .grid{
-display:flex;
-flex-wrap:wrap;
-gap:20px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
 }
 
 .card{
-flex:1;
-min-width:250px;
+background:#f4f4f4;
+padding:20px;
+border-radius:10px;
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+.card img{
+width:100%;
+height:180px;
+object-fit:cover;
+border-radius:10px;
+margin-bottom:15px;
+}
+
+.card h3{
+margin-bottom:10px;
 }
 
 footer{
-background:#333;
+background:#111;
 color:white;
 text-align:center;
-padding:20px;
-margin-top:20px;
+padding:25px;
 }
 
 </style>
@@ -78,18 +119,25 @@ margin-top:20px;
 
 <body>
 
-<header>
-<h1>Portafolio Virtual de Evidencias</h1>
-<p>Problemas Económicos de México y Sustentabilidad</p>
-<p>Primer Parcial</p>
-</header>
+<!-- pantalla inicial -->
 
-<nav>
-<a href="#recursos">Recursos Naturales</a>
-<a href="#sectores">Sectores Económicos</a>
-<a href="#autor">Diseñador</a>
-<a href="#fuentes">Fuentes</a>
-</nav>
+<div class="hero">
+
+<h1>Portafolio Virtual</h1>
+<p>Problemas Económicos de México y Sustentabilidad</p>
+
+<div class="botones">
+
+<a href="#recursos" class="btn">Recursos Naturales</a>
+
+<a href="#sectores" class="btn">Sectores Económicos</a>
+
+  
+</div>
+
+</div>
+
+<!-- recursos -->
 
 <section id="recursos">
 
@@ -98,41 +146,52 @@ margin-top:20px;
 <div class="grid">
 
 <div class="card">
-<h3>1.1 Recursos Renovables</h3>
-<p>Son recursos que se regeneran naturalmente como el agua, el viento, la energía solar y los bosques.</p>
-<img src="https://upload.wikimedia.org/wikipedia/commons/7/73/Solar_panels.jpg">
+<img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231">
+<h3>1.1 Renovables</h3>
+<p>Son recursos que se regeneran naturalmente como agua, energía solar, viento y bosques.</p>
 </div>
 
 <div class="card">
-<h3>1.2 Recursos No Renovables</h3>
-<p>Son recursos limitados como el petróleo, gas natural, carbón y minerales.</p>
-<img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Oil_pump.jpg">
+<img src="https://images.unsplash.com/photo-1581091215367-59ab6c2f9b1b">
+<h3>1.2 No Renovables</h3>
+<p>Recursos limitados como petróleo, gas natural, carbón y minerales.</p>
 </div>
 
 <div class="card">
+<img src="https://images.unsplash.com/photo-1569163139394-de4e4f43e4e2">
 <h3>1.3 Problemas Ambientales</h3>
-<p>El uso excesivo de recursos provoca contaminación, deforestación y cambio climático.</p>
-<img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/Deforestation.jpg">
+<p>La contaminación, deforestación y cambio climático afectan los recursos naturales.</p>
 </div>
 
-</div>
-
+<div class="card">
+<img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da">
 <h3>1.4 Población</h3>
+<p>El crecimiento de la población impacta el uso de recursos y el desarrollo económico.</p>
+</div>
 
-<p>La población influye en el uso de recursos y en el desarrollo económico.</p>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1515169067865-5387ec356754">
+<h3>Pobreza</h3>
+<p>La pobreza es la falta de recursos suficientes para cubrir necesidades básicas.</p>
+</div>
 
-<h4>1.4.1 Pobreza</h4>
-<p>La pobreza es la falta de recursos para cubrir necesidades básicas.</p>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d">
+<h3>Desempleo</h3>
+<p>El desempleo afecta el crecimiento económico y el bienestar social.</p>
+</div>
 
-<h4>1.4.2 Desempleo</h4>
-<p>El desempleo ocurre cuando las personas buscan trabajo y no lo encuentran.</p>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1556745757-8d76bdb6984b">
+<h3>Economía Informal</h3>
+<p>Actividades económicas que no están registradas oficialmente.</p>
+</div>
 
-<h4>1.4.3 Economía Informal</h4>
-<p>La economía informal incluye trabajos sin registro legal o sin pago de impuestos.</p>
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/6/65/Street_market.jpg">
+</div>
 
 </section>
+
+<!-- sectores -->
 
 <section id="sectores">
 
@@ -141,72 +200,57 @@ margin-top:20px;
 <div class="grid">
 
 <div class="card">
+<img src="https://images.unsplash.com/photo-1500595046743-cd271d694d30">
 <h3>2.1 Desarrollo Agropecuario</h3>
-<p>Incluye agricultura, ganadería, pesca y explotación forestal.</p>
-<img src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Farming.jpg">
+<p>Incluye agricultura, ganadería, pesca y producción forestal.</p>
 </div>
 
 <div class="card">
+<img src="https://images.unsplash.com/photo-1581092919535-7146ff4b39f2">
 <h3>2.2 Desarrollo Industrial</h3>
-<p>La industria transforma materias primas en productos elaborados.</p>
-<img src="https://upload.wikimedia.org/wikipedia/commons/0/0e/Factory.jpg">
+<p>Transformación de materias primas en productos elaborados.</p>
 </div>
 
 <div class="card">
-<h3>2.3 Desarrollo de Servicios</h3>
-<p>El sector servicios proporciona actividades como transporte, telecomunicaciones y vivienda.</p>
-<img src="https://upload.wikimedia.org/wikipedia/commons/8/8c/Transport.jpg">
+<img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231">
+<h3>2.3 Transporte</h3>
+<p>Permite el movimiento de personas y mercancías.</p>
 </div>
 
+<div class="card">
+<img src="https://images.unsplash.com/photo-1518770660439-4636190af475">
+<h3>Telecomunicaciones</h3>
+<p>Internet, telefonía y tecnologías de comunicación.</p>
 </div>
 
-<h4>2.3.1 Transporte</h4>
-<p>Permite trasladar personas y mercancías.</p>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa">
+<h3>Vivienda</h3>
+<p>Infraestructura básica para el bienestar de la población.</p>
+</div>
 
-<h4>2.3.2 Telecomunicaciones</h4>
-<p>Incluye internet, telefonía y medios de comunicación.</p>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231">
+<h3>Agua Potable</h3>
+<p>Servicios de agua y alcantarillado esenciales para la salud.</p>
+</div>
 
-<h4>2.3.3 Vivienda</h4>
-<p>Garantiza condiciones adecuadas para vivir.</p>
-
-<h4>2.3.4 Agua Potable y Alcantarillado</h4>
-<p>Servicios básicos para la salud pública.</p>
-
+<div class="card">
+<img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b">
 <h3>2.4 Educación</h3>
-<p>La educación impulsa el desarrollo social y económico del país.</p>
+<p>Base fundamental para el desarrollo económico y social.</p>
+</div>
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/4/4c/School_classroom.jpg">
-
-</section>
-
-<section id="autor">
-
-<h2>Datos del Diseñador</h2>
-
-<p><b>Nombre:</b> Tu nombre</p>
-<p><b>Escuela:</b> Tu escuela</p>
-<p><b>Materia:</b> Problemas Económicos de México</p>
-<p><b>Profesor:</b> Nombre del profesor</p>
-<p><b>Grupo:</b> Tu grupo</p>
-<p><b>Fecha:</b> Fecha de entrega</p>
-
-</section>
-
-<section id="fuentes">
-
-<h2>Fuentes de Información (APA)</h2>
-
-<p>Méndez Morales, J. S. (2012). Problemas económicos de México y sustentabilidad. McGraw-Hill.</p>
-
-<p>INEGI. (2023). Información estadística de México. https://www.inegi.org.mx</p>
-
-<p>ONU. (2023). Desarrollo sostenible. https://www.un.org</p>
+</div>
 
 </section>
 
 <footer>
-<p>Portafolio Virtual - Proyecto Escolar</p>
+
+<p>Portafolio Escolar | Problemas Económicos de México</p>
+
 </footer>
 
 </body>
 </html>
+
